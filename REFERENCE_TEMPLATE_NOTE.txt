@@ -1,1 +1,0 @@
-The Excel template supplied in the conversation was used as a guide for candidate screening fields. The web app exports a similar field-wise report.
